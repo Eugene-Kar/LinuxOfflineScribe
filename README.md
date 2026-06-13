@@ -44,14 +44,20 @@ Because **LinuxOfflineScribe** bypasses heavy neural network transformers in fav
 
 ## 🚀 Installation & Setup
 
-### 1. Clone the Repository
-Get the project code on your machine:
+### Option A: Automated Installer (Recommended)
+You can clone the repository and run the setup script which will automatically detect your display server (X11 or Wayland), install system packages, verify `uv` installation, and download/extract the lightweight speech model:
+
 ```bash
 git clone https://github.com/Eugene-Kar/LinuxOfflineScribe.git
 cd LinuxOfflineScribe
+./install.sh
 ```
 
-### 2. Install System Dependencies
+### Option B: Manual Installation
+<details>
+<summary>Click to view manual installation steps</summary>
+
+#### 1. Install System Dependencies
 Your system needs a few core command-line tools to handle audio streaming, clipboard operations, and window interactions. Install them based on your display server (X11 or Wayland):
 
 **For X11 Users (e.g., Mint, classic Ubuntu/Debian):**
@@ -71,7 +77,7 @@ Make sure you have `uv` installed for managing Python. If you don't have it yet,
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-### 3. Download the Language Model
+#### 2. Download the Language Model
 Download and extract the lightweight English Vosk model (approx. 40MB) directly inside the repository directory:
 
 ```bash
@@ -81,12 +87,13 @@ mv vosk-model-small-en-us-0.15 model
 rm vosk-model-small-en-us-0.15.zip
 ```
 
-### 4. Make Scripts Executable
+#### 3. Make Scripts Executable
 Ensure the scripts have execution permissions:
 
 ```bash
 chmod +x dictate.py toggle_dictation.sh
 ```
+</details>
 
 ---
 
