@@ -1,5 +1,14 @@
 # LinuxOfflineScribe 🎤📜
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Platform](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=black)](https://www.linux.org/)
+[![Language](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Mode](https://img.shields.io/badge/Mode-100%25%20Offline-success)](https://github.com/Eugene-Kar/LinuxOfflineScribe)
+[![Display Server](https://img.shields.io/badge/Display-X11%20%7C%20Wayland-blue)](https://github.com/Eugene-Kar/LinuxOfflineScribe)
+[![RAM Usage](https://img.shields.io/badge/RAM-%3C50MB-brightgreen)](https://github.com/Eugene-Kar/LinuxOfflineScribe)
+[![Speech Engine](https://img.shields.io/badge/Engine-Vosk-orange)](https://alphacephei.com/vosk/)
+[![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
+
 An ultra-lightweight, 100% offline, global voice dictation system for Linux. Inspired by Windows Dictation (`Win + H`), but engineered to run flawlessly on resource-constrained hardware and completely immune to custom keyboard layout bugs (like Dvorak).
 
 Unlike modern AI speech-to-text engines that require heavy transformer models or modern AVX2 CPU instructions, **LinuxOfflineScribe** uses a highly-optimized, low-overhead Kaldi engine. It streams audio directly from your hardware mic, translates it locally in real-time, and injects it into your active window via the system clipboard.
